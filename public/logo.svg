@@ -1,0 +1,30 @@
+<svg width="160" height="220" viewBox="0 0 160 220" xmlns="http://www.w3.org/2000/svg">
+  <title>Business Nesta mark</title>
+  <g fill="none" fill-rule="evenodd">
+    <path
+      d="M40 20c-8.837 0-16 7.163-16 16v148c0 8.837 7.163 16 16 16h48c44.183 0 80-35.817 80-80s-35.817-80-80-80H68V36c0-8.837-7.163-16-16-16H40Z"
+      fill="#050505"
+      fill-rule="nonzero"
+    />
+    <path
+      d="M64 76h24c30.376 0 55 24.624 55 55s-24.624 55-55 55H64V76Z"
+      fill="#fff"
+    />
+    <path
+      d="M64 90h22c23.196 0 42 18.804 42 42s-18.804 42-42 42H64V90Z"
+      fill="#050505"
+    />
+    <text
+      x="80"
+      y="210"
+      font-family="Verdana, 'Space Grotesk', sans-serif"
+      font-size="28"
+      text-anchor="middle"
+      letter-spacing="12"
+      fill="#050505"
+    >
+      B NESTA
+    </text>
+  </g>
+</svg>
+
